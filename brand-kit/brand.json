@@ -1,0 +1,118 @@
+{
+  "schema": "video-creation-skills.brand/1",
+  "name": "ZARO",
+  "slug": "zaro",
+  "website": "https://zaro.ar",
+  "tagline": "Tan cerca como siempre.",
+  "cta": "Mandáselo al que vende con vos.",
+  "colors": {
+    "ink": "#152232",
+    "primary": "#2E3D57",
+    "secondary": "#FF7D97",
+    "highlight": "#F0365A",
+    "positive": "#2BD38B",
+    "background": "#F4F6F9",
+    "paper": "#FFFFFF",
+    "frame": "#152232",
+    "muted": "#8F9AB0",
+    "text": "#26354F",
+    "line": "#E1E4EA"
+  },
+  "gradient": "linear-gradient(180deg,#2E3D57 0%,#26354F 45%,#1A2738 85%,#152232 100%)",
+  "fonts": {
+    "display": {
+      "family": "Jost",
+      "file": "fonts/Jost-700.ttf",
+      "weights": "700",
+      "google": "Jost"
+    },
+    "body": {
+      "family": "Jost",
+      "file": "fonts/Jost-400.ttf",
+      "weights": "400",
+      "google": "Jost"
+    },
+    "mono": {
+      "family": "DM Mono",
+      "file": "",
+      "weights": "400 500",
+      "google": "DM Mono"
+    }
+  },
+  "logo": {
+    "color": "logos/zaro-mark.png",
+    "inverse": "logos/zaro-mark.png",
+    "mark": "logos/zaro-mark.png"
+  },
+  "voice": {
+    "tone": [
+      "directo",
+      "concreto",
+      "de agencia",
+      "cercano"
+    ],
+    "person": "vos (a la agencia) / nosotros (ZARO)",
+    "reading_level": "llano, frases cortas",
+    "do": [
+      "Una idea por pieza; la palabra clave en rosa.",
+      "Hablarle a la agencia y al vendedor, no al comprador final.",
+      "Usar datos reales y verificados (porcentajes, años, plazos).",
+      "Mostrar la plataforma en uso: prefiltro, aprobado, firma, liquidación.",
+      "Cerrar con el legal: Sujeto a aprobación crediticia y condiciones de cada entidad.",
+      "Las condiciones de una oferta van visibles junto a la oferta, no en el legal."
+    ],
+    "dont": [
+      "Prometer aprobación o resultados.",
+      "Segmentación visible (\"agencias que ya operaron\").",
+      "Cantidad de empleados o datos internos.",
+      "Números inventados o sin confirmar."
+    ],
+    "banned": {
+      "garantizado": "sujeto a aprobación",
+      "aprobación asegurada": "aprobado en el momento, sujeto a aprobación",
+      "tú": "vos"
+    },
+    "soft": {
+      "más ventas": "evitar como promesa; preferir 'más oportunidades'",
+      "rapidísimo": "reemplazar por el plazo real"
+    },
+    "pronunciations": {
+      "ZARO": "Saro",
+      "0 km": "cero kilómetro"
+    },
+    "product_terms": [
+      "ZARO",
+      "Prefiltro con DNI",
+      "Veraz",
+      "WhatsApp",
+      "App ZARO"
+    ]
+  },
+  "audio": {
+    "music_mood": "pulse-drive",
+    "voice_hint": "voz rioplatense, neutra, ritmo ágil"
+  },
+  "sources": [
+    {
+      "kind": "user",
+      "ref": "Historia IG 'Créditos prendarios 2011 → 0 km' (captura de Sergio, 23/12/2026)",
+      "used_for": "colores, tipografía, layout"
+    },
+    {
+      "kind": "local",
+      "ref": "reels/seguridad_v3/logo.png",
+      "used_for": "logo"
+    },
+    {
+      "kind": "local",
+      "ref": "stories/2026-12-21/render.py",
+      "used_for": "rosa #ED3054/#F0365A, legal"
+    },
+    {
+      "kind": "user",
+      "ref": "conversación 21-25/12/2026",
+      "used_for": "tono, reglas, CTA"
+    }
+  ],
+  "updated": "2026-12-25"
+}
